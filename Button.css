@@ -1,0 +1,32 @@
+.calc-button {
+  border: 1px solid #cccccc;
+  border-radius: 12px;
+  background-color: #e5e5e5;
+  color: black;
+  font-size: 22px;
+  min-height: 62px;
+  cursor: pointer;
+}
+
+.calc-button.operator {
+  background-color: #d1d1d1;
+  color: #b34b32;
+}
+
+.calc-button.equal {
+  background-color: #f39a7d;
+  border: none;
+}
+
+.calc-button.clear {
+  background-color: #d98ab5;
+  border: none;
+}
+
+.calc-button.zero {
+  grid-column: span 2;
+}
+
+.calc-button.wide {
+  grid-column: span 2;
+}
